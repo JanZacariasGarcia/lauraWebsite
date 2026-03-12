@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FAF6F0;
+  --color-cream-dark: #F0E8DC;
+  --color-sand: #E8DDD0;
+  --color-sand-dark: #D4C4B0;
+  --color-terracotta: #C4724A;
+  --color-terracotta-light: #D98E68;
+  --color-terracotta-dark: #A85A35;
+  --color-sage: #7A8C6E;
+  --color-sage-light: #9AAD8C;
+  --color-sage-dark: #5C6E52;
+  --color-brown: #2C2416;
+  --color-brown-mid: #5C4A30;
+  --color-brown-light: #8C7258;
+
+  --font-display: "Cormorant Garamond", "Georgia", serif;
+  --font-body: "Inter", "Helvetica Neue", sans-serif;
+
+  --breakpoint-xs: 480px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-brown);
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .text-cream { color: var(--color-cream); }
+  .text-terracotta { color: var(--color-terracotta); }
+  .text-sage { color: var(--color-sage); }
+  .text-brown { color: var(--color-brown); }
+  .text-brown-mid { color: var(--color-brown-mid); }
+  .text-sand { color: var(--color-sand); }
+
+  .bg-cream { background-color: var(--color-cream); }
+  .bg-cream-dark { background-color: var(--color-cream-dark); }
+  .bg-sand { background-color: var(--color-sand); }
+  .bg-sand-dark { background-color: var(--color-sand-dark); }
+  .bg-terracotta { background-color: var(--color-terracotta); }
+  .bg-sage { background-color: var(--color-sage); }
+  .bg-sage-light { background-color: var(--color-sage-light); }
+  .bg-brown { background-color: var(--color-brown); }
+
+  .border-sand { border-color: var(--color-sand); }
+  .border-terracotta { border-color: var(--color-terracotta); }
+  .border-sage { border-color: var(--color-sage); }
+  .border-brown { border-color: var(--color-brown); }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
